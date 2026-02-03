@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum - StudzAI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: linear-gradient(135deg, #448AFF 0%, #00BCD4 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #448AFF;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .app-name {
+            font-size: 1.2em;
+            color: #5F6368;
+            margin-bottom: 30px;
+        }
+
+        .last-updated {
+            background: #F5F7FA;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            color: #5F6368;
+        }
+
+        h2 {
+            color: #00BCD4;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #E0E0E0;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #448AFF;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact-box {
+            background: #E3F2FD;
+            border-left: 4px solid #448AFF;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+
+        .contact-box strong {
+            color: #448AFF;
+        }
+
+        a {
+            color: #448AFF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .language-switch {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .language-switch button {
+            background: #448AFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .language-switch button:hover {
+            background: #00BCD4;
+        }
+
+        .language-switch button.active {
+            background: #00BCD4;
+        }
+
+        .language-content {
+            display: none;
+        }
+
+        .language-content.active {
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>⚖️ Impressum</h1>
+    <div class="app-name">StudzAI - Intelligente Lern-App</div>
+
+    <div class="language-switch">
+        <button onclick="switchLanguage('de')" id="btn-de" class="active">🇩🇪 Deutsch</button>
+        <button onclick="switchLanguage('en')" id="btn-en">🇬🇧 English</button>
+    </div>
+
+    <div id="content-de" class="language-content active">
+        <div class="last-updated">
+            <strong>Letzte Aktualisierung:</strong> 3. Februar 2026<br>
+            <strong>Version:</strong> 1.0
+        </div>
+
+        <h2>Angaben gemäß § 5 TMG</h2>
+        <div class="contact-box">
+            <p><strong>Verantwortlich für den Inhalt:</strong></p>
+            <p>
+                <strong>Name:</strong> [INSERT YOUR FULL NAME HERE]<br>
+                <strong>Anschrift:</strong> [INSERT STREET AND HOUSE NUMBER HERE]<br>
+                68526 Ladenburg<br>
+                Deutschland
+            </p>
+        </div>
+
+        <h2>Kontakt</h2>
+        <div class="contact-box">
+            <p>
+                <strong>E-Mail:</strong> <a href="mailto:smartcheffai@gmail.com">smartcheffai@gmail.com</a>
+            </p>
+        </div>
+
+        <h2>EU-Streitschlichtung</h2>
+        <p>
+            Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+            <a href="https://ec.europa.eu/consumers/odr/" target="_blank">https://ec.europa.eu/consumers/odr/</a>
+        </p>
+        <p>
+            Unsere E-Mail-Adresse finden Sie oben im Impressum.
+        </p>
+
+        <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+        <p>
+            Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+            Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+
+        <h2>Haftung für Inhalte</h2>
+        <p>
+            Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den
+            allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht
+            verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen
+            zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+        </p>
+        <p>
+            Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen
+            Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der
+            Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden
+            Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+        </p>
+
+        <h2>Haftung für Links</h2>
+        <p>
+            Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
+            Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der
+            verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die
+            verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft.
+            Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar.
+        </p>
+        <p>
+            Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte
+            einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige
+            Links umgehend entfernen.
+        </p>
+
+        <h2>Urheberrecht</h2>
+        <p>
+            Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen
+            Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der
+            Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
+            Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet.
+        </p>
+        <p>
+            Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte
+            Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem
+            auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei
+            Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+        </p>
+
+        <h2>Hinweis zur KI-Nutzung</h2>
+        <p>
+            StudzAI nutzt künstliche Intelligenz (Google Gemini API) zur Generierung von Lerninhalten. Die durch
+            die KI generierten Inhalte werden automatisch erstellt und können Fehler oder Ungenauigkeiten enthalten.
+            Wir übernehmen keine Haftung für die Richtigkeit, Vollständigkeit oder Aktualität der durch KI
+            generierten Inhalte.
+        </p>
+    </div>
+
+    <div id="content-en" class="language-content">
+        <div class="last-updated">
+            <strong>Last Updated:</strong> February 3, 2026<br>
+            <strong>Version:</strong> 1.0
+        </div>
+
+        <h2>Legal Notice (pursuant to § 5 TMG)</h2>
+        <div class="contact-box">
+            <p><strong>Responsible for content:</strong></p>
+            <p>
+                <strong>Name:</strong> [INSERT YOUR FULL NAME HERE]<br>
+                <strong>Address:</strong> [INSERT STREET AND HOUSE NUMBER HERE]<br>
+                68526 Ladenburg<br>
+                Germany
+            </p>
+        </div>
+
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>
+                <strong>Email:</strong> <a href="mailto:smartcheffai@gmail.com">smartcheffai@gmail.com</a>
+            </p>
+        </div>
+
+        <h2>EU Dispute Resolution</h2>
+        <p>
+            The European Commission provides a platform for online dispute resolution (ODR):
+            <a href="https://ec.europa.eu/consumers/odr/" target="_blank">https://ec.europa.eu/consumers/odr/</a>
+        </p>
+        <p>
+            Our email address can be found above in the legal notice.
+        </p>
+
+        <h2>Consumer Dispute Resolution / Universal Arbitration Board</h2>
+        <p>
+            We are neither willing nor obligated to participate in dispute resolution proceedings before a
+            consumer arbitration board.
+        </p>
+
+        <h2>Liability for Content</h2>
+        <p>
+            As a service provider, we are responsible for our own content on these pages in accordance with
+            § 7 para. 1 TMG under general law. However, according to §§ 8 to 10 TMG, we are not obligated as
+            a service provider to monitor transmitted or stored third-party information or to investigate
+            circumstances that indicate illegal activity.
+        </p>
+        <p>
+            Obligations to remove or block the use of information under general law remain unaffected. However,
+            liability in this regard is only possible from the time of knowledge of a specific legal violation.
+            Upon becoming aware of such violations, we will remove this content immediately.
+        </p>
+
+        <h2>Liability for Links</h2>
+        <p>
+            Our website contains links to external third-party websites over whose content we have no control.
+            Therefore, we cannot assume any liability for this external content. The respective provider or
+            operator of the pages is always responsible for the content of the linked pages. The linked pages
+            were checked for possible legal violations at the time of linking. Illegal content was not
+            recognizable at the time of linking.
+        </p>
+        <p>
+            However, permanent monitoring of the content of linked pages is unreasonable without concrete
+            evidence of a legal violation. Upon becoming aware of legal violations, we will remove such
+            links immediately.
+        </p>
+
+        <h2>Copyright</h2>
+        <p>
+            The content and works created by the site operators on these pages are subject to German copyright law.
+            Duplication, processing, distribution, and any kind of exploitation outside the limits of copyright
+            require the written consent of the respective author or creator. Downloads and copies of this page
+            are only permitted for private, non-commercial use.
+        </p>
+        <p>
+            Insofar as the content on this site was not created by the operator, the copyrights of third parties
+            are respected. In particular, third-party content is marked as such. Should you nevertheless become
+            aware of a copyright infringement, please inform us accordingly. Upon becoming aware of legal
+            violations, we will remove such content immediately.
+        </p>
+
+        <h2>AI Usage Notice</h2>
+        <p>
+            StudzAI uses artificial intelligence (Google Gemini API) to generate learning content. Content
+            generated by AI is created automatically and may contain errors or inaccuracies. We assume no
+            liability for the accuracy, completeness, or timeliness of AI-generated content.
+        </p>
+    </div>
+</div>
+
+<script>
+    function switchLanguage(lang) {
+        // Hide all content
+        document.querySelectorAll('.language-content').forEach(el => {
+            el.classList.remove('active');
+        });
+
+        // Show selected content
+        document.getElementById('content-' + lang).classList.add('active');
+
+        // Update buttons
+        document.querySelectorAll('.language-switch button').forEach(btn => {
+            btn.classList.remove('active');
+        });
+        document.getElementById('btn-' + lang).classList.add('active');
+
+        // Update page language
+        document.documentElement.lang = lang;
+    }
+</script>
+</body>
+</html>
